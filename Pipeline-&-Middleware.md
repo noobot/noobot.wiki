@@ -16,9 +16,6 @@ Thread.Sleep(TimeSpan.FromSeconds(3));
 yield return incomingMessage.ReplyToChannel("Waiting after");
 ```
 
-#### Why would I want to use MiddlewareBase?
-MiddlewareBase is not required for your `middleware` to be supported - you will just have to handle incoming messages and meta information yourself - make sure you don't break the `middleware chain`.
-
 #### How to I setup my `pipeline`?
 Within the project you will find a class called `src/Noobot.Custom/PipelineManager`, simply add your `middleware` to the `Initialise()` function. 
 ```
