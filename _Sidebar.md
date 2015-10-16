@@ -1,4 +1,4 @@
- - Test
- - test
-	 - test
-	 - 
+ - [Home](https://github.com/Workshop2/noobot/wiki)
+ - [Customising Noobot](https://github.com/Workshop2/noobot/wiki/Customising-Noobot)
+	 - [Pipeline & Middleware](https://github.com/Workshop2/noobot/wiki/Pipeline-&-Middleware)
+	 - [Plugins](https://github.com/Workshop2/noobot/wiki/Plugins)
