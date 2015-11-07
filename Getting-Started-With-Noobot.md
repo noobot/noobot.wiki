@@ -4,7 +4,7 @@ This page should help you get started with your new Noobot.
 
 ## Get Noobot up and running quickly
 
-1. Clone the repository: `git clone https://github.com/Workshop2/noobot.git`
+1. Clone the repository: `git clone https://github.com/noobot/noobot.git`
 2. Go to `src/Noobot.Runner/Configuration` and create a copy of `config.default.json`. 
 3. Rename the copy to `config.json`.
 4. Go to your Team's Slack [bot integration page](https://my.slack.com/services/new/bot).
