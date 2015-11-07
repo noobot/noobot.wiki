@@ -31,4 +31,4 @@ protected override void Initialise()
 **Please note:** the ordering of the pipeline is important.
 
 #### Async?
-Well, kinda. The `pipeline` is contained within a `TPL Task` which means a response can take as long as it needs.
+YUP. The `pipeline` is contained within a `TPL Task` which means a response can take as long as it needs.
