@@ -1,5 +1,3 @@
-# Getting Started With Noobot
-
 This page should help you get started with your new Noobot.
 
 ## Get Noobot up and running quickly
