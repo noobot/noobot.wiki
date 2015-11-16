@@ -1,4 +1,3 @@
-### Plugins
 `Plugins` are initialised and run once the bot is connected to Slack. All `plugins` must implement the `IPlugin` interface and are defined to be used in the `PluginManager` found in `src/Noobot.Custom/PluginManager` in a similar fashion to the `PipelineManager`
 
 ```
