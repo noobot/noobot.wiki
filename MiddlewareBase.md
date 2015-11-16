@@ -1,4 +1,3 @@
-#MiddlewareBase
 `MiddlewareBase` is an abstract class you can inherit from that gives you loads of awesome features out of the box.
 
 ## Why would I want to use `MiddlewareBase`?
