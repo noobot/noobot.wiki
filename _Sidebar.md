@@ -1,3 +1,4 @@
+ - [Home](https://github.com/noobot/noobot/wiki)
 	 - [Getting Started](https://github.com/noobot/noobot/wiki/Getting-Started-With-Noobot)
  - [Customising Noobot](https://github.com/noobot/noobot/wiki/Customising-Noobot)
 	 - [Pipeline & Middleware](https://github.com/noobot/noobot/wiki/Pipeline-&-Middleware)
