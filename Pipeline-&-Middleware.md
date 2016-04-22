@@ -16,7 +16,7 @@ Thread.Sleep(TimeSpan.FromSeconds(3));
 yield return incomingMessage.ReplyToChannel("Waiting after");
 ```
 
-#### How to I setup my `pipeline`?
+#### How do I setup my `pipeline`?
 Within the project you will find a class called `src/Noobot.Custom/PipelineManager`, simply add your `middleware` to the `Initialise()` function. 
 ```
 protected override void Initialise()
