@@ -1,7 +1,1 @@
- - [Home](/noobot/noobot/wiki)
-	 - [Getting Started](/noobot/noobot/wiki/Getting-Started-With-Noobot)
-	 - [Install as a service](/noobot/noobot/wiki/Install-as-Windows-Service)
- - [Customising Noobot](/noobot/noobot/wiki/Customising-Noobot)
-	 - [Pipeline & Middleware](/noobot/noobot/wiki/Pipeline-&-Middleware)
-		 - [MiddlewareBase](/noobot/noobot/wiki/MiddlewareBase)
-	 - [Plugins](/noobot/noobot/wiki/Plugins)
+TBC
