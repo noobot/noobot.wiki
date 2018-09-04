@@ -9,7 +9,8 @@ This page should help you get started with your new Noobot.
    a. Legacy via Custom Integrations: 
      1. Go to your Team's Slack [bot integration page](https://my.slack.com/services/new/bot).
      2. Enter 'noobot' as the Username and click the 'Add Bot Integration' button.
-     3. Copy the generated API key 
+     3. Copy the generated API key
+
   b. As an app [will provide more feature such as interactive messages]
       1. Go to https://api.slack.com/apps, 
       2. Under ``Add features and functionality`` select Bots, add a Bot user.
