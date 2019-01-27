@@ -26,4 +26,4 @@ This page should help you get started with your new Noobot.
   ```
 6. Build and run your Noobot solution.
 
-You should now be able to send messages to Noobot in your Team's Slack. Try direct messaging with `@noobot: help` to see a list of commands.
+You should now be able to send messages to Noobot in your Team's Slack. Try direct messaging with `@noobot help` to see a list of commands.
